@@ -1,10 +1,9 @@
 [versions]
 java = "25"
-slf4j = "2.0.17"
-graal = "24.1.0"
-wisecodersCommonGradle = "37.0.0"
-wisecodersCommonLib = "82.0.0"
-wisecodersCommonJdbc = "22.0.0"
+slf4j = "2.0.20"
+wisecodersCommonGradle = "38.0.0"
+wisecodersCommonLib = "83.0.0"
+wisecodersCommonJdbc = "23.0.0"
 
 
 [libraries]
@@ -13,20 +12,17 @@ wisecoders-commonJdbc-commonJdbcJvm = { module = "com.wisecoders.common-jdbc:com
 wisecoders-commonJdbc-commonJdbcAws = { module = "com.wisecoders.common-jdbc:common-jdbc-aws", version.ref = "wisecodersCommonJdbc" }
 
 slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
-logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.5.18" }
-scylladb-javaDriverCore = { module = "com.scylladb:java-driver-core", version = "4.17.0.1" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version = "1.6.8" }
+scylladb-javaDriverCore = { module = "com.scylladb:java-driver-core", version = "4.19.4.0" }
 cassandraDriverKerberos = { module = "com.instaclustr:cassandra-driver-kerberos", version = "3.0.0" }
-awsSdk2-bom = { module = "software.amazon.awssdk:bom", version = "2.33.4" }
+awsSdk2-bom = { module = "software.amazon.awssdk:bom", version = "2.60.3" }
 awsSdk2-secretsManager = { module = "software.amazon.awssdk:secretsmanager" }
-jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version = "2.22.0" }
+jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version = "2.23.0" }
 jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind" }
 
 
 # test libraries
-junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version = "5.13.3" }
-junit-platformLauncher = { module = "org.junit.platform:junit-platform-launcher", version = "1.13.3" }
-assertj-core = { module = "org.assertj:assertj-core", version = "3.27.3" }
-mockito-junit-jupiter = { module = "org.mockito:mockito-junit-jupiter", version = "5.23.0" }
+mockito-junit-jupiter = { module = "org.mockito:mockito-junit-jupiter", version = "5.25.0" }
 
 
 [plugins]
